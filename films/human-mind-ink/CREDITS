@@ -1,0 +1,8 @@
+Third-party assets planned for this film:
+
+- Microsoft Edge TTS (`hi-IN-MadhurNeural`): online neural speech service; review Microsoft's current terms before any commercial use.
+- Devanagari subtitle font: to be selected and recorded here after checking its licence and glyph coverage.
+- Chinese Ink Wash drawing engine and procedural rice-paper compositor: this repository's own source code.
+- Background score and foley: planned as original procedural composition and synthesis; no third-party recording planned.
+
+This file is a planned asset register. Replace it with the final verified asset list before distribution.
